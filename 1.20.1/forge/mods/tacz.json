@@ -18,10 +18,12 @@
         "key.tacz.crawl.desc": {},
         "key.tacz.refit.desc": {},
         "key.tacz.shoot.desc": {
-          "channels": ["keyMapping"]
+          "channels": ["keyMapping"],
+          "defaultMode": "HOLD"
         },
         "key.tacz.aim.desc": {
-          "channels": ["keyMapping"]
+          "channels": ["keyMapping"],
+          "defaultMode": "HOLD"
         }
       },
       "screenKeys": {

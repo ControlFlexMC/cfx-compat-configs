@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "ControlFlex Community Configs",
-  "generated": "2026-11-19T13:47:08Z",
+  "generated": "2026-11-28T23:43:39Z",
   "items": [
     {
       "mod_id": "cobblemon",
@@ -118,6 +118,15 @@
       "sha256": "802d77228dacd585d1dee45e626386816e03d2cd6d4e1bd9f3fd910a5f9d9c2c",
       "home_pages": [
         "https://www.curseforge.com/minecraft/mc-mods/snowy-spirit"
+      ]
+    },
+    {
+      "mod_id": "tacz",
+      "mod_name": "Timeless & Classics Guns: Zero",
+      "path": "mods/tacz.json",
+      "sha256": "cc5978790398da8ba49e1bb3aa298442d66a02618c1328539df45ff7d5ed10d3",
+      "home_pages": [
+        "https://www.curseforge.com/minecraft/mc-mods/timeless-and-classics-zero"
       ]
     }
   ]
