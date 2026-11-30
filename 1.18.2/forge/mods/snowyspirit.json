@@ -9,12 +9,13 @@
   "mod_versions": [
     {
       "version": "",
-      "vehicleInput": [
+      "driving": [
         {
-          "classes": [
-            "net.mehvahdjukaar.snowyspirit.common.entity.SledEntity"
+          "targets": [
+            "snowyspirit:sled"
           ],
-          "mode": "EIGHT_WAY"
+          "inputMode": "EIGHT_WAY",
+          "name": "config#01"
         }
       ]
     }
