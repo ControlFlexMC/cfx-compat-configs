@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "ControlFlex Community Configs",
-  "generated": "2026-11-28T23:43:39Z",
+  "generated": "2026-11-30T13:36:11Z",
   "items": [
     {
       "mod_id": "mts",
@@ -16,7 +16,7 @@
       "mod_id": "snowyspirit",
       "mod_name": "Snowy Spirit",
       "path": "mods/snowyspirit.json",
-      "sha256": "802d77228dacd585d1dee45e626386816e03d2cd6d4e1bd9f3fd910a5f9d9c2c",
+      "sha256": "bb2803631d3e4ee4451a4ae2a3d84914a5b7d24ec978bb5c55a1f0de00347d90",
       "home_pages": [
         "https://www.curseforge.com/minecraft/mc-mods/snowy-spirit"
       ]
