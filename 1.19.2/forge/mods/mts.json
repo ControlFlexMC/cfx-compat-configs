@@ -14,7 +14,7 @@
       ]
     }
   ],
-  "config_version": "1.0.0",
+  "config_version": "1.0.1",
   "mod_versions": [
     {
       "version": "",
@@ -26,7 +26,30 @@
       "ignoreKeys": [
         "Import Packs (Developers Only)"
       ],
-      "tips": []
+      "tips": [],
+      "driving": [
+        {
+          "inputMode": "EIGHT_WAY",
+          "name": "config#01",
+          "targets": [
+            "mts:builder_seat"
+          ],
+          "overrideActions": [
+            "cfx_compat_vehicles:forward_throttle",
+            "cfx_compat_vehicles:brake_reverse",
+            "cfx_compat_vehicles:steer_left",
+            "cfx_compat_vehicles:steer_right"
+          ],
+          "defaults": {
+            "main": {
+              "cfx_compat_vehicles:forward_throttle": "leftStickUp|HOLD",
+              "cfx_compat_vehicles:brake_reverse": "leftStickDown|HOLD",
+              "cfx_compat_vehicles:steer_left": "leftStickLeft|HOLD",
+              "cfx_compat_vehicles:steer_right": "leftStickRight|HOLD"
+            }
+          }
+        }
+      ]
     }
   ]
 }
