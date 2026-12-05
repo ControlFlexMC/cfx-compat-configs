@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "ControlFlex Community Configs",
-  "generated": "2026-12-05T08:39:56Z",
+  "generated": "2026-12-05T11:52:12Z",
   "items": [
     {
       "mod_id": "emi",
@@ -16,7 +16,7 @@
       "mod_id": "mts",
       "mod_name": "Immersive Vehicles (MTS)",
       "path": "mods/mts.json",
-      "sha256": "4be2735d6e5b13ded665aba26e015db34c5d3b39dd4ac1cd8401ab65ec4bf2c0",
+      "sha256": "4fe5fa5a47c934bcf4aad2da6a1c96deb0ef3049e0c3b5a911fa4201145ac220",
       "home_pages": [
         "https://www.curseforge.com/minecraft/mc-mods/minecraft-transport-simulator"
       ]
