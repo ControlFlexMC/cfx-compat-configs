@@ -38,7 +38,9 @@
             "cfx_compat_vehicles:forward_throttle",
             "cfx_compat_vehicles:brake_reverse",
             "cfx_compat_vehicles:steer_left",
-            "cfx_compat_vehicles:steer_right"
+            "cfx_compat_vehicles:steer_right",
+            "use",
+            "attack"
           ],
           "defaults": {
             "main": {
