@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "ControlFlex Community Configs",
-  "generated": "2026-12-05T08:26:12Z",
+  "generated": "2026-12-05T12:11:01Z",
   "items": [
     {
       "mod_id": "cobblemon",
@@ -61,7 +61,7 @@
       "mod_id": "spookydoors",
       "mod_name": "Spooky Doors",
       "path": "mods/spookydoors.json",
-      "sha256": "d71b977a6d91635ab82f262e79445f8abf93a86a8a233e966ef0ec2ae00cde12",
+      "sha256": "c743d18fb7aab1e7058ce9ed25133f303b3148e2e8f00a6dbea8d36058189277",
       "home_pages": [
         "https://www.curseforge.com/minecraft/mc-mods/spooky-doors"
       ]

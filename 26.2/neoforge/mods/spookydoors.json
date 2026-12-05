@@ -8,7 +8,10 @@
   "dependencies": [
     {
       "mod_id": "cfx_compat_spookydoors",
-      "mod_name": "Control Flex x Spooky Doors"
+      "mod_name": "Control Flex x Spooky Doors",
+      "home_pages": [
+        "https://www.curseforge.com/minecraft/mc-mods/cfx-x-spookydoors"
+      ]
     }
   ],
   "config_version": "1.0.0",
