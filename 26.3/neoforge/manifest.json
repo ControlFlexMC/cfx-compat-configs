@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "ControlFlex Community Configs",
-  "generated": "2026-11-18T02:11:26Z",
+  "generated": "2026-12-05T08:26:12Z",
   "items": [
     {
       "mod_id": "effortlessbuilding",
@@ -28,6 +28,15 @@
       "sha256": "dcda1fd4c452e4415a993a99b3f1ac58ca3442d2d06b63782b77b2eea775a1b3",
       "home_pages": [
         "https://www.curseforge.com/minecraft/mc-mods/jei"
+      ]
+    },
+    {
+      "mod_id": "spookydoors",
+      "mod_name": "Spooky Doors",
+      "path": "mods/spookydoors.json",
+      "sha256": "d71b977a6d91635ab82f262e79445f8abf93a86a8a233e966ef0ec2ae00cde12",
+      "home_pages": [
+        "https://www.curseforge.com/minecraft/mc-mods/spooky-doors"
       ]
     }
   ]

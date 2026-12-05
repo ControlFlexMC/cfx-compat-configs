@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "ControlFlex Community Configs",
-  "generated": "2026-11-30T13:36:11Z",
+  "generated": "2026-12-05T08:26:12Z",
   "items": [
     {
       "mod_id": "cobblemon",
@@ -73,6 +73,15 @@
       "sha256": "bb2803631d3e4ee4451a4ae2a3d84914a5b7d24ec978bb5c55a1f0de00347d90",
       "home_pages": [
         "https://www.curseforge.com/minecraft/mc-mods/snowy-spirit"
+      ]
+    },
+    {
+      "mod_id": "spookydoors",
+      "mod_name": "Spooky Doors",
+      "path": "mods/spookydoors.json",
+      "sha256": "d71b977a6d91635ab82f262e79445f8abf93a86a8a233e966ef0ec2ae00cde12",
+      "home_pages": [
+        "https://www.curseforge.com/minecraft/mc-mods/spooky-doors"
       ]
     }
   ]
