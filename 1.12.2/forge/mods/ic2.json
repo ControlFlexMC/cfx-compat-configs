@@ -1,0 +1,22 @@
+{
+  "mod_id": "ic2",
+  "mod_name": "IndustrialCraft 2",
+  "home_page": "https://www.curseforge.com/minecraft/mc-mods/industrial-craft",
+  "contributors": ["ifels"],
+  "config_version": "1.0.0",
+  "mod_versions": [
+    {
+      "version": "",
+      "inGameKeys": {
+        "channels": ["keyMapping"],
+        "ALT Key": { "defaultMode": "HOLD" },
+        "Boost Key": { "defaultMode": "HOLD" },
+        "Mode Switch Key": { "defaultMode": "HOLD" },
+        "Side Inventory Key": { "defaultMode": "HOLD" },
+        "Hub Expand Key": { "defaultMode": "HOLD" }
+      },
+      "screenKeys": {},
+      "overlayKeys": {}
+    }
+  ]
+}

@@ -1,8 +1,17 @@
 {
   "schemaVersion": 1,
   "name": "ControlFlex Community Configs",
-  "generated": "2026-12-05T11:52:12Z",
+  "generated": "2026-12-08T02:15:03Z",
   "items": [
+    {
+      "mod_id": "ic2",
+      "mod_name": "IndustrialCraft 2",
+      "path": "mods/ic2.json",
+      "sha256": "4eed260021b8cecd98fcfd4a3ff64ae1eac68a83225a0aa63f1f679e33bd2532",
+      "home_pages": [
+        "https://www.curseforge.com/minecraft/mc-mods/industrial-craft"
+      ]
+    },
     {
       "mod_id": "mts",
       "mod_name": "Immersive Vehicles (MTS)",
