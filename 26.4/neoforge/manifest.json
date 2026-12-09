@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "name": "ControlFlex Community Configs",
+  "generated": "2026-12-09T14:16:38Z",
+  "items": [
+    {
+      "mod_id": "spookydoors",
+      "mod_name": "Spooky Doors",
+      "path": "mods/spookydoors.json",
+      "sha256": "c743d18fb7aab1e7058ce9ed25133f303b3148e2e8f00a6dbea8d36058189277",
+      "home_pages": [
+        "https://www.curseforge.com/minecraft/mc-mods/spooky-doors"
+      ]
+    }
+  ]
+}
