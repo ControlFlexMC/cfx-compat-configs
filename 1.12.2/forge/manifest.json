@@ -1,8 +1,17 @@
 {
   "schemaVersion": 1,
   "name": "ControlFlex Community Configs",
-  "generated": "2026-12-08T02:15:03Z",
+  "generated": "2026-12-26T13:49:03Z",
   "items": [
+    {
+      "mod_id": "carryon",
+      "mod_name": "Carry On",
+      "path": "mods/carryon.json",
+      "sha256": "10e489cbe47198758acad11111a944aff1f88faad5b0bf6a651e2a327b0e723e",
+      "home_pages": [
+        "https://www.curseforge.com/minecraft/mc-mods/carry-on"
+      ]
+    },
     {
       "mod_id": "ic2",
       "mod_name": "IndustrialCraft 2",

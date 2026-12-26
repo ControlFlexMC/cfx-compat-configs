@@ -1,8 +1,17 @@
 {
   "schemaVersion": 1,
   "name": "ControlFlex Community Configs",
-  "generated": "2026-12-26T00:30:45Z",
+  "generated": "2026-12-26T13:49:03Z",
   "items": [
+    {
+      "mod_id": "carryon",
+      "mod_name": "Carry On",
+      "path": "mods/carryon.json",
+      "sha256": "22b5a4f0cd541d46f32853e5a8924c96e0783a84ca0b82eac2ea5ec59d0870a4",
+      "home_pages": [
+        "https://www.curseforge.com/minecraft/mc-mods/carry-on"
+      ]
+    },
     {
       "mod_id": "effortlessbuilding",
       "mod_name": "Effortless Building",
