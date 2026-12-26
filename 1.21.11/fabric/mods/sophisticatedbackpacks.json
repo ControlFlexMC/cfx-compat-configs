@@ -1,0 +1,25 @@
+{
+  "mod_id": "sophisticatedbackpacks",
+  "mod_name": "Sophisticated Backpacks",
+  "home_page": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks",
+  "contributors": [
+    "ifels"
+  ],
+  "config_version": "1.0.0",
+  "mod_versions": [
+    {
+      "version": "",
+      "inGameKeys": {
+        "key.sophisticatedbackpacks.open_backpack": {}
+      },
+      "screenKeys": {
+        "key.sophisticatedbackpacks.open_backpack": {
+          "addToScreens": [
+            "net.minecraft.client.gui.screens.inventory.*InventoryScreen"
+          ]
+        }
+      },
+      "overlayKeys": {}
+    }
+  ]
+}

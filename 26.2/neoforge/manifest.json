@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "ControlFlex Community Configs",
-  "generated": "2026-12-05T12:11:01Z",
+  "generated": "2026-12-26T00:30:45Z",
   "items": [
     {
       "mod_id": "effortlessbuilding",
@@ -37,6 +37,15 @@
       "sha256": "add253650afa58beece9f16d55f28ce536a9f9fae5bf2506db0ebcfd8c03b43d",
       "home_pages": [
         "https://www.curseforge.com/minecraft/mc-mods/minemenu"
+      ]
+    },
+    {
+      "mod_id": "sophisticatedbackpacks",
+      "mod_name": "Sophisticated Backpacks",
+      "path": "mods/sophisticatedbackpacks.json",
+      "sha256": "39bdac9b51a9dcbf5bb90f46256ecdcdd137e7b7074ebf0c7f121cda96f2a2b1",
+      "home_pages": [
+        "https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks"
       ]
     },
     {
