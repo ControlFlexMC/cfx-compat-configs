@@ -10,10 +10,10 @@
     {
       "version": "",
       "inGameKeys": {
-        "key.sophisticatedbackpacks.open_backpack": {}
+        "keybind.sophisticatedbackpacks.open_backpack": {}
       },
       "screenKeys": {
-        "key.sophisticatedbackpacks.open_backpack": {
+        "keybind.sophisticatedbackpacks.open_backpack": {
           "addToScreens": [
             "net.minecraft.client.gui.screens.inventory.*InventoryScreen"
           ]

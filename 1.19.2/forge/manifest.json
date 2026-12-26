@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "ControlFlex Community Configs",
-  "generated": "2026-12-26T00:30:45Z",
+  "generated": "2026-12-26T00:46:37Z",
   "items": [
     {
       "mod_id": "emi",
@@ -34,7 +34,7 @@
       "mod_id": "sophisticatedbackpacks",
       "mod_name": "Sophisticated Backpacks",
       "path": "mods/sophisticatedbackpacks.json",
-      "sha256": "39bdac9b51a9dcbf5bb90f46256ecdcdd137e7b7074ebf0c7f121cda96f2a2b1",
+      "sha256": "4a041f09f84e1657ef0dc4a349c982246e94e0893de80d6acd0feef9ff23c73a",
       "home_pages": [
         "https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks"
       ]
