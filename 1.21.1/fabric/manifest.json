@@ -1,8 +1,17 @@
 {
   "schemaVersion": 1,
   "name": "ControlFlex Community Configs",
-  "generated": "2026-12-26T00:30:45Z",
+  "generated": "2026-12-26T13:39:23Z",
   "items": [
+    {
+      "mod_id": "carryon",
+      "mod_name": "Carry On",
+      "path": "mods/carryon.json",
+      "sha256": "66225ef8de544bf81cf363be59c996926a16aa4e84dbb6880fadf5a418ac407f",
+      "home_pages": [
+        "https://www.curseforge.com/minecraft/mc-mods/carry-on"
+      ]
+    },
     {
       "mod_id": "cobblemon",
       "mod_name": "Cobblemon",

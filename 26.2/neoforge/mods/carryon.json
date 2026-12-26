@@ -1,0 +1,31 @@
+{
+  "mod_id": "carryon",
+  "mod_name": "Carry On",
+  "home_page": "https://www.curseforge.com/minecraft/mc-mods/carry-on",
+  "contributors": [
+    "ifels"
+  ],
+  "config_version": "1.0.0",
+  "mod_versions": [
+    {
+      "version": "",
+      "inGameKeys": {
+        "key.carry.desc": {
+          "channels": [
+            "keyMapping"
+          ],
+          "defaultMode": "HOLD"
+        }
+      },
+      "tips": [
+        {
+          "key": "key.carry.desc",
+          "text": {
+            "en_us": "Keep Carry bound to a keyboard key (not Unbound); the keyboard key itself does not need to be pressed. Use HOLD mode on the controller.",
+            "zh_cn": "必须给 Carry 保留一个键盘键绑定（不能设为未绑定）；这个键盘键本身不需要按。手柄请使用 HOLD 模式。"
+          }
+        }
+      ]
+    }
+  ]
+}
