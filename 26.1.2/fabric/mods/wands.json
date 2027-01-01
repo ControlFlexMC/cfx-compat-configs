@@ -1,0 +1,61 @@
+{
+  "mod_id": "wands",
+  "mod_name": "Building Wands",
+  "home_page": "https://www.curseforge.com/minecraft/mc-mods/building-wands",
+  "contributors": [
+    "ifels"
+  ],
+  "dependencies": [
+    {
+      "mod_id": "cfx_compat_wands",
+      "mod_name": "Control Flex x Building Wands",
+      "home_pages": [
+        "https://www.curseforge.com/minecraft/mc-mods/cfx-building-wands"
+      ]
+    }
+  ],
+  "config_version": "1.0.0",
+  "mod_versions": [
+    {
+      "version": "",
+      "inGameKeys": {
+        "channels": [
+          "keyMapping"
+        ],
+        "key.wands.wand_menu": {},
+        "key.wands.wand_mode": {},
+        "key.wands.wand_action": {},
+        "key.wands.wand_orientation": {},
+        "key.wands.wand_undo": {},
+        "key.wands.wand_invert": {},
+        "key.wands.wand_fill_circle": {},
+        "key.wands.wand_rotate": {},
+        "key.wands.wand_palette_mode": {},
+        "key.wands.m_inc": {},
+        "key.wands.m_dec": {},
+        "key.wands.n_inc": {},
+        "key.wands.n_dec": {},
+        "key.wands.toggle_stair_slab": {},
+        "key.wands.area_diagonal_spread": {},
+        "key.wands.inc_sel_block": {},
+        "key.wands.palette_menu": {},
+        "key.wands.clear_wand": {},
+        "key.wands.pin": {},
+        "key.wands.cycle_palette": {},
+        "key.wands.blueprint": {
+          "defaultMode": "HOLD"
+        },
+        "key.wands.handbook": {}
+      },
+      "tips": [
+        {
+          "key": "key.wands.blueprint",
+          "text": {
+            "en_us": "Defaults to HOLD: tap to cycle the active blueprint, hold to open the blueprint carousel. Bind it to a controller button and use quick taps for single steps.",
+            "zh_cn": "默认 HOLD 模式：轻按切换蓝图，按住打开蓝图轮盘。绑在手柄按键上，单步切换用轻点即可。"
+          }
+        }
+      ]
+    }
+  ]
+}

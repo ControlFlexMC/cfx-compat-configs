@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "ControlFlex Community Configs",
-  "generated": "2026-12-26T13:49:03Z",
+  "generated": "2027-01-01T00:24:22Z",
   "items": [
     {
       "mod_id": "carryon",
@@ -163,6 +163,15 @@
       "sha256": "cc5978790398da8ba49e1bb3aa298442d66a02618c1328539df45ff7d5ed10d3",
       "home_pages": [
         "https://www.curseforge.com/minecraft/mc-mods/timeless-and-classics-zero"
+      ]
+    },
+    {
+      "mod_id": "wands",
+      "mod_name": "Building Wands",
+      "path": "mods/wands.json",
+      "sha256": "8a1ea6c6f9ddc94d527ff9e42eb5bb92846600fd15ec22788fcfeb1901ad6e12",
+      "home_pages": [
+        "https://www.curseforge.com/minecraft/mc-mods/building-wands"
       ]
     }
   ]

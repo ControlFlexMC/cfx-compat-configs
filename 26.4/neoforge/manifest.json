@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "ControlFlex Community Configs",
-  "generated": "2026-12-26T13:49:04Z",
+  "generated": "2027-01-01T00:24:22Z",
   "items": [
     {
       "mod_id": "carryon",
@@ -19,6 +19,15 @@
       "sha256": "c743d18fb7aab1e7058ce9ed25133f303b3148e2e8f00a6dbea8d36058189277",
       "home_pages": [
         "https://www.curseforge.com/minecraft/mc-mods/spooky-doors"
+      ]
+    },
+    {
+      "mod_id": "wands",
+      "mod_name": "Building Wands",
+      "path": "mods/wands.json",
+      "sha256": "8a1ea6c6f9ddc94d527ff9e42eb5bb92846600fd15ec22788fcfeb1901ad6e12",
+      "home_pages": [
+        "https://www.curseforge.com/minecraft/mc-mods/building-wands"
       ]
     }
   ]

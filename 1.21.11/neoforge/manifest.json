@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "ControlFlex Community Configs",
-  "generated": "2026-12-26T13:49:03Z",
+  "generated": "2027-01-01T00:24:22Z",
   "items": [
     {
       "mod_id": "carryon",
@@ -55,6 +55,15 @@
       "sha256": "39bdac9b51a9dcbf5bb90f46256ecdcdd137e7b7074ebf0c7f121cda96f2a2b1",
       "home_pages": [
         "https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks"
+      ]
+    },
+    {
+      "mod_id": "wands",
+      "mod_name": "Building Wands",
+      "path": "mods/wands.json",
+      "sha256": "8a1ea6c6f9ddc94d527ff9e42eb5bb92846600fd15ec22788fcfeb1901ad6e12",
+      "home_pages": [
+        "https://www.curseforge.com/minecraft/mc-mods/building-wands"
       ]
     }
   ]
